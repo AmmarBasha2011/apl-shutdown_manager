@@ -1,20 +1,20 @@
 {
-  "name": "shutdown_manager",
-  "package": "shutdown-manager",
-  "version": "1.0.0",
-  "title": "مكتبة shutdown_manager — مكتبة shutdown_manager للغة APL للغة APL",
-  "description": "مكتبة shutdown_manager للغة APL. كلمات عربية للغة APL تلف حزمة shutdown_manager.",
-  "entry": "shutdown_manager_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "shutdown-manager"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "shutdown_manager"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-shutdown_manager"
+ "name": "shutdown_manager",
+ "package": "shutdown-manager",
+ "version": "1.0.0",
+ "title": "مكتبة shutdown_manager للغة APL",
+ "description": "مكتبة shutdown_manager للغة APL. كلمات عربية للغة APL تلف حزمة shutdown_manager.",
+ "entry": "shutdown_manager_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "shutdown-manager"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "shutdown_manager"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-shutdown_manager"
 }
